@@ -1,0 +1,589 @@
+Filename,FilePath,True_Class,Predicted_Class,Confidence_%,Is_Correct
+Tomato leaf bacterial spot (1).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (1).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (10).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (10).jpg,Bacterial_spot,Septoria_leaf_spot,97.41,NO
+Tomato leaf bacterial spot (11).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (11).jpg,Bacterial_spot,Late_blight,81.90,NO
+Tomato leaf bacterial spot (12).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (12).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (13).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (13).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (14).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (14).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (15).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (15).jpg,Bacterial_spot,Septoria_leaf_spot,98.78,NO
+Tomato leaf bacterial spot (16).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (16).jpg,Bacterial_spot,Septoria_leaf_spot,99.97,NO
+Tomato leaf bacterial spot (17).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (17).jpg,Bacterial_spot,Septoria_leaf_spot,95.19,NO
+Tomato leaf bacterial spot (18).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (18).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (19).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (19).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (2).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (2).jpg,Bacterial_spot,Septoria_leaf_spot,99.23,NO
+Tomato leaf bacterial spot (20).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (20).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (21).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (21).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (22).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (22).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (23).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (23).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (24).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (24).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (25).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (25).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (26).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (26).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (27).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (27).jpg,Bacterial_spot,Septoria_leaf_spot,99.99,NO
+Tomato leaf bacterial spot (28).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (28).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (29).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (29).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (3).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (3).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (30).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (30).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (31).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (31).jpg,Bacterial_spot,Septoria_leaf_spot,99.75,NO
+Tomato leaf bacterial spot (32).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (32).jpg,Bacterial_spot,Leaf_Mold,100.00,NO
+Tomato leaf bacterial spot (33).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (33).jpg,Bacterial_spot,Late_blight,95.38,NO
+Tomato leaf bacterial spot (34).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (34).jpg,Bacterial_spot,Septoria_leaf_spot,99.99,NO
+Tomato leaf bacterial spot (35).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (35).jpg,Bacterial_spot,Bacterial_spot,43.43,YES
+Tomato leaf bacterial spot (36).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (36).jpg,Bacterial_spot,Septoria_leaf_spot,99.99,NO
+Tomato leaf bacterial spot (37).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (37).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (38).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (38).jpg,Bacterial_spot,Septoria_leaf_spot,99.96,NO
+Tomato leaf bacterial spot (39).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (39).jpg,Bacterial_spot,Septoria_leaf_spot,99.60,NO
+Tomato leaf bacterial spot (4).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (4).jpg,Bacterial_spot,Bacterial_spot,100.00,YES
+Tomato leaf bacterial spot (40).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (40).jpg,Bacterial_spot,Septoria_leaf_spot,97.26,NO
+Tomato leaf bacterial spot (41).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (41).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (42).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (42).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (43).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (43).jpg,Bacterial_spot,Leaf_Mold,98.94,NO
+Tomato leaf bacterial spot (44).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (44).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (45).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (45).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (46).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (46).jpg,Bacterial_spot,Yellow_Leaf_Curl_Virus,97.01,NO
+Tomato leaf bacterial spot (47).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (47).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (48).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (48).jpg,Bacterial_spot,Late_blight,99.84,NO
+Tomato leaf bacterial spot (49).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (49).jpg,Bacterial_spot,Septoria_leaf_spot,94.76,NO
+Tomato leaf bacterial spot (5).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (5).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (50).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (50).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (51).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (51).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (52).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (52).jpg,Bacterial_spot,Bacterial_spot,99.99,YES
+Tomato leaf bacterial spot (53).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (53).jpg,Bacterial_spot,Late_blight,99.48,NO
+Tomato leaf bacterial spot (54).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (54).jpg,Bacterial_spot,Bacterial_spot,99.99,YES
+Tomato leaf bacterial spot (55).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (55).jpg,Bacterial_spot,Bacterial_spot,51.58,YES
+Tomato leaf bacterial spot (56).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (56).jpg,Bacterial_spot,Septoria_leaf_spot,99.31,NO
+Tomato leaf bacterial spot (57).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (57).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (58).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (58).jpg,Bacterial_spot,Bacterial_spot,100.00,YES
+Tomato leaf bacterial spot (59).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (59).jpg,Bacterial_spot,Late_blight,92.30,NO
+Tomato leaf bacterial spot (6).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (6).jpg,Bacterial_spot,Late_blight,99.48,NO
+Tomato leaf bacterial spot (60).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (60).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (61).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (61).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (62).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (62).jpg,Bacterial_spot,Septoria_leaf_spot,99.28,NO
+Tomato leaf bacterial spot (63).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (63).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (64).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (64).jpg,Bacterial_spot,Late_blight,94.61,NO
+Tomato leaf bacterial spot (65).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (65).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (66).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (66).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (67).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (67).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (68).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (68).jpg,Bacterial_spot,Septoria_leaf_spot,99.98,NO
+Tomato leaf bacterial spot (69).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (69).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (7).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (7).jpg,Bacterial_spot,Septoria_leaf_spot,99.85,NO
+Tomato leaf bacterial spot (70).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (70).jpg,Bacterial_spot,Bacterial_spot,99.78,YES
+Tomato leaf bacterial spot (71).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (71).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (72).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (72).jpg,Bacterial_spot,Bacterial_spot,99.95,YES
+Tomato leaf bacterial spot (73).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (73).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (74).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (74).jpg,Bacterial_spot,Septoria_leaf_spot,97.88,NO
+Tomato leaf bacterial spot (75).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (75).jpg,Bacterial_spot,Late_blight,81.92,NO
+Tomato leaf bacterial spot (76).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (76).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (77).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (77).jpg,Bacterial_spot,Septoria_leaf_spot,98.04,NO
+Tomato leaf bacterial spot (78).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (78).jpg,Bacterial_spot,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf bacterial spot (79).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (79).jpg,Bacterial_spot,Septoria_leaf_spot,95.05,NO
+Tomato leaf bacterial spot (8).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (8).jpg,Bacterial_spot,Septoria_leaf_spot,99.96,NO
+Tomato leaf bacterial spot (80).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (80).jpg,Bacterial_spot,Bacterial_spot,100.00,YES
+Tomato leaf bacterial spot (81).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (81).jpg,Bacterial_spot,Bacterial_spot,100.00,YES
+Tomato leaf bacterial spot (82).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (82).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (83).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (83).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (84).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (84).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (85).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (85).jpg,Bacterial_spot,Bacterial_spot,100.00,YES
+Tomato leaf bacterial spot (86).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (86).jpg,Bacterial_spot,Bacterial_spot,81.74,YES
+Tomato leaf bacterial spot (87).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (87).jpg,Bacterial_spot,Septoria_leaf_spot,98.52,NO
+Tomato leaf bacterial spot (88).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (88).jpg,Bacterial_spot,Yellow_Leaf_Curl_Virus,99.98,NO
+Tomato leaf bacterial spot (89).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (89).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (9).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (9).jpg,Bacterial_spot,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf bacterial spot (90).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (90).jpg,Bacterial_spot,Leaf_Mold,99.79,NO
+Tomato leaf bacterial spot (91).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (91).jpg,Bacterial_spot,Septoria_leaf_spot,97.90,NO
+Tomato leaf bacterial spot (92).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (92).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (93).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (93).jpg,Bacterial_spot,Bacterial_spot,99.87,YES
+Tomato leaf bacterial spot (94).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (94).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf bacterial spot (95).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (95).jpg,Bacterial_spot,Septoria_leaf_spot,100.00,NO
+Tomato leaf bacterial spot (96).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (96).jpg,Bacterial_spot,Late_blight,99.99,NO
+Tomato leaf bacterial spot (97).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (97).jpg,Bacterial_spot,Bacterial_spot,90.44,YES
+Tomato leaf bacterial spot (98).jpg,2_normalized_data\test1\Bacterial_spot\Tomato leaf bacterial spot (98).jpg,Bacterial_spot,Late_blight,100.00,NO
+Tomato leaf late blight (1).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (1).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (10).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (10).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (100).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (100).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (101).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (101).jpg,Late_blight,Late_blight,99.30,YES
+Tomato leaf late blight (11).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (11).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (12).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (12).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (13).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (13).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (14).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (14).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (15).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (15).jpg,Late_blight,Late_blight,56.32,YES
+Tomato leaf late blight (16).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (16).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (17).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (17).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (18).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (18).jpg,Late_blight,Late_blight,90.23,YES
+Tomato leaf late blight (19).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (19).jpg,Late_blight,Bacterial_spot,99.45,NO
+Tomato leaf late blight (2).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (2).jpg,Late_blight,Bacterial_spot,96.33,NO
+Tomato leaf late blight (20).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (20).jpg,Late_blight,Late_blight,99.97,YES
+Tomato leaf late blight (21).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (21).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (22).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (22).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (23).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (23).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (24).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (24).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (25).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (25).jpg,Late_blight,Late_blight,90.19,YES
+Tomato leaf late blight (26).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (26).jpg,Late_blight,Late_blight,87.36,YES
+Tomato leaf late blight (27).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (27).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (28).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (28).jpg,Late_blight,Late_blight,96.51,YES
+Tomato leaf late blight (29).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (29).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (3).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (3).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (30).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (30).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (31).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (31).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (32).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (32).jpg,Late_blight,Late_blight,99.75,YES
+Tomato leaf late blight (33).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (33).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (34).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (34).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (35).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (35).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (36).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (36).jpg,Late_blight,Late_blight,99.98,YES
+Tomato leaf late blight (37).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (37).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (38).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (38).jpg,Late_blight,Leaf_Mold,82.27,NO
+Tomato leaf late blight (39).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (39).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (4).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (4).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (40).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (40).jpg,Late_blight,Bacterial_spot,99.91,NO
+Tomato leaf late blight (41).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (41).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (42).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (42).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (43).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (43).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (44).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (44).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (45).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (45).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (46).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (46).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (47).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (47).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (48).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (48).jpg,Late_blight,Late_blight,99.16,YES
+Tomato leaf late blight (49).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (49).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (5).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (5).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (50).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (50).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (51).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (51).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (52).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (52).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (53).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (53).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (54).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (54).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (55).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (55).jpg,Late_blight,Late_blight,96.54,YES
+Tomato leaf late blight (56).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (56).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (57).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (57).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (58).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (58).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (59).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (59).jpg,Late_blight,Late_blight,74.47,YES
+Tomato leaf late blight (6).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (6).jpg,Late_blight,Late_blight,99.97,YES
+Tomato leaf late blight (60).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (60).jpg,Late_blight,Late_blight,99.82,YES
+Tomato leaf late blight (61).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (61).jpg,Late_blight,Bacterial_spot,96.16,NO
+Tomato leaf late blight (62).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (62).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (63).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (63).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (64).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (64).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (65).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (65).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (66).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (66).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (67).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (67).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (68).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (68).jpg,Late_blight,Septoria_leaf_spot,82.45,NO
+Tomato leaf late blight (69).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (69).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (7).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (7).jpg,Late_blight,Yellow_Leaf_Curl_Virus,99.95,NO
+Tomato leaf late blight (70).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (70).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (71).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (71).jpg,Late_blight,Septoria_leaf_spot,99.96,NO
+Tomato leaf late blight (72).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (72).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (73).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (73).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (74).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (74).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (75).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (75).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (76).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (76).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (77).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (77).jpg,Late_blight,Septoria_leaf_spot,100.00,NO
+Tomato leaf late blight (78).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (78).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (79).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (79).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (8).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (8).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (80).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (80).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (81).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (81).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (82).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (82).jpg,Late_blight,Bacterial_spot,100.00,NO
+Tomato leaf late blight (83).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (83).jpg,Late_blight,Yellow_Leaf_Curl_Virus,98.15,NO
+Tomato leaf late blight (84).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (84).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (85).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (85).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (86).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (86).jpg,Late_blight,Late_blight,99.94,YES
+Tomato leaf late blight (87).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (87).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (88).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (88).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (89).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (89).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (9).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (9).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (90).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (90).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (91).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (91).jpg,Late_blight,Late_blight,99.99,YES
+Tomato leaf late blight (92).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (92).jpg,Late_blight,Late_blight,99.79,YES
+Tomato leaf late blight (93).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (93).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (94).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (94).jpg,Late_blight,Bacterial_spot,95.60,NO
+Tomato leaf late blight (95).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (95).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (96).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (96).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (97).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (97).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (98).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (98).jpg,Late_blight,Late_blight,100.00,YES
+Tomato leaf late blight (99).jpg,2_normalized_data\test1\Late_blight\Tomato leaf late blight (99).jpg,Late_blight,Late_blight,100.00,YES
+Tomato mold leaf (1).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (1).jpg,Leaf_Mold,Bacterial_spot,100.00,NO
+Tomato mold leaf (10).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (10).jpg,Leaf_Mold,Late_blight,99.59,NO
+Tomato mold leaf (11).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (11).jpg,Leaf_Mold,Bacterial_spot,99.53,NO
+Tomato mold leaf (12).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (12).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (13).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (13).jpg,Leaf_Mold,Septoria_leaf_spot,100.00,NO
+Tomato mold leaf (14).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (14).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (15).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (15).jpg,Leaf_Mold,Bacterial_spot,100.00,NO
+Tomato mold leaf (16).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (16).jpg,Leaf_Mold,Septoria_leaf_spot,55.42,NO
+Tomato mold leaf (17).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (17).jpg,Leaf_Mold,Late_blight,99.97,NO
+Tomato mold leaf (18).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (18).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (19).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (19).jpg,Leaf_Mold,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato mold leaf (2).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (2).jpg,Leaf_Mold,Leaf_Mold,99.46,YES
+Tomato mold leaf (20).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (20).jpg,Leaf_Mold,Late_blight,99.99,NO
+Tomato mold leaf (21).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (21).jpg,Leaf_Mold,Septoria_leaf_spot,90.55,NO
+Tomato mold leaf (22).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (22).jpg,Leaf_Mold,Late_blight,93.37,NO
+Tomato mold leaf (23).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (23).jpg,Leaf_Mold,Mosaic_virus,99.91,NO
+Tomato mold leaf (24).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (24).jpg,Leaf_Mold,Leaf_Mold,57.99,YES
+Tomato mold leaf (25).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (25).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (26).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (26).jpg,Leaf_Mold,Late_blight,70.05,NO
+Tomato mold leaf (27).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (27).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (28).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (28).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (29).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (29).jpg,Leaf_Mold,Late_blight,99.70,NO
+Tomato mold leaf (3).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (3).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (30).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (30).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (31).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (31).jpg,Leaf_Mold,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato mold leaf (32).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (32).jpg,Leaf_Mold,Leaf_Mold,98.91,YES
+Tomato mold leaf (33).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (33).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (34).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (34).jpg,Leaf_Mold,Yellow_Leaf_Curl_Virus,99.98,NO
+Tomato mold leaf (35).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (35).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (36).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (36).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (37).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (37).jpg,Leaf_Mold,Yellow_Leaf_Curl_Virus,88.69,NO
+Tomato mold leaf (38).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (38).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (39).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (39).jpg,Leaf_Mold,Bacterial_spot,99.08,NO
+Tomato mold leaf (4).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (4).jpg,Leaf_Mold,Leaf_Mold,100.00,YES
+Tomato mold leaf (40).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (40).jpg,Leaf_Mold,Yellow_Leaf_Curl_Virus,99.28,NO
+Tomato mold leaf (41).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (41).jpg,Leaf_Mold,Bacterial_spot,100.00,NO
+Tomato mold leaf (42).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (42).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (43).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (43).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (44).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (44).jpg,Leaf_Mold,Late_blight,98.16,NO
+Tomato mold leaf (45).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (45).jpg,Leaf_Mold,Bacterial_spot,100.00,NO
+Tomato mold leaf (46).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (46).jpg,Leaf_Mold,Late_blight,97.22,NO
+Tomato mold leaf (47).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (47).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (48).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (48).jpg,Leaf_Mold,Bacterial_spot,99.42,NO
+Tomato mold leaf (49).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (49).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (5).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (5).jpg,Leaf_Mold,Bacterial_spot,100.00,NO
+Tomato mold leaf (50).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (50).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (51).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (51).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (52).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (52).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (53).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (53).jpg,Leaf_Mold,Leaf_Mold,100.00,YES
+Tomato mold leaf (54).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (54).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (55).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (55).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (56).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (56).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (57).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (57).jpg,Leaf_Mold,Bacterial_spot,99.47,NO
+Tomato mold leaf (58).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (58).jpg,Leaf_Mold,healthy,61.05,NO
+Tomato mold leaf (59).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (59).jpg,Leaf_Mold,Yellow_Leaf_Curl_Virus,78.34,NO
+Tomato mold leaf (6).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (6).jpg,Leaf_Mold,Bacterial_spot,95.83,NO
+Tomato mold leaf (60).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (60).jpg,Leaf_Mold,Septoria_leaf_spot,100.00,NO
+Tomato mold leaf (61).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (61).jpg,Leaf_Mold,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato mold leaf (62).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (62).jpg,Leaf_Mold,Bacterial_spot,99.99,NO
+Tomato mold leaf (63).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (63).jpg,Leaf_Mold,Late_blight,99.88,NO
+Tomato mold leaf (64).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (64).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (65).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (65).jpg,Leaf_Mold,Late_blight,56.50,NO
+Tomato mold leaf (66).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (66).jpg,Leaf_Mold,Bacterial_spot,97.37,NO
+Tomato mold leaf (67).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (67).jpg,Leaf_Mold,Late_blight,99.94,NO
+Tomato mold leaf (68).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (68).jpg,Leaf_Mold,Leaf_Mold,68.81,YES
+Tomato mold leaf (69).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (69).jpg,Leaf_Mold,Bacterial_spot,97.92,NO
+Tomato mold leaf (7).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (7).jpg,Leaf_Mold,Late_blight,99.74,NO
+Tomato mold leaf (70).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (70).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (71).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (71).jpg,Leaf_Mold,Leaf_Mold,100.00,YES
+Tomato mold leaf (72).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (72).jpg,Leaf_Mold,Late_blight,62.94,NO
+Tomato mold leaf (73).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (73).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (74).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (74).jpg,Leaf_Mold,Late_blight,99.99,NO
+Tomato mold leaf (75).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (75).jpg,Leaf_Mold,Yellow_Leaf_Curl_Virus,70.19,NO
+Tomato mold leaf (76).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (76).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (77).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (77).jpg,Leaf_Mold,Yellow_Leaf_Curl_Virus,99.45,NO
+Tomato mold leaf (78).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (78).jpg,Leaf_Mold,Yellow_Leaf_Curl_Virus,99.85,NO
+Tomato mold leaf (79).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (79).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (8).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (8).jpg,Leaf_Mold,Leaf_Mold,100.00,YES
+Tomato mold leaf (80).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (80).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (81).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (81).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato mold leaf (82).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (82).jpg,Leaf_Mold,Late_blight,91.57,NO
+Tomato mold leaf (83).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (83).jpg,Leaf_Mold,Leaf_Mold,99.99,YES
+Tomato mold leaf (84).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (84).jpg,Leaf_Mold,Septoria_leaf_spot,99.88,NO
+Tomato mold leaf (85).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (85).jpg,Leaf_Mold,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato mold leaf (9).jpg,2_normalized_data\test1\Leaf_Mold\Tomato mold leaf (9).jpg,Leaf_Mold,Late_blight,100.00,NO
+Tomato leaf mosaic virus (1).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (1).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,84.34,NO
+Tomato leaf mosaic virus (10).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (10).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf mosaic virus (11).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (11).jpg,Mosaic_virus,Late_blight,100.00,NO
+Tomato leaf mosaic virus (12).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (12).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf mosaic virus (13).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (13).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,99.99,NO
+Tomato leaf mosaic virus (14).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (14).jpg,Mosaic_virus,Late_blight,99.99,NO
+Tomato leaf mosaic virus (15).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (15).jpg,Mosaic_virus,Late_blight,100.00,NO
+Tomato leaf mosaic virus (16).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (16).jpg,Mosaic_virus,Late_blight,100.00,NO
+Tomato leaf mosaic virus (17).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (17).jpg,Mosaic_virus,Late_blight,99.98,NO
+Tomato leaf mosaic virus (18).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (18).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf mosaic virus (19).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (19).jpg,Mosaic_virus,healthy,84.48,NO
+Tomato leaf mosaic virus (2).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (2).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,99.99,NO
+Tomato leaf mosaic virus (20).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (20).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,69.86,NO
+Tomato leaf mosaic virus (21).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (21).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,98.21,NO
+Tomato leaf mosaic virus (22).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (22).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf mosaic virus (23).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (23).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf mosaic virus (24).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (24).jpg,Mosaic_virus,Late_blight,94.39,NO
+Tomato leaf mosaic virus (25).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (25).jpg,Mosaic_virus,Mosaic_virus,89.06,YES
+Tomato leaf mosaic virus (26).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (26).jpg,Mosaic_virus,Septoria_leaf_spot,99.92,NO
+Tomato leaf mosaic virus (27).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (27).jpg,Mosaic_virus,Late_blight,56.05,NO
+Tomato leaf mosaic virus (28).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (28).jpg,Mosaic_virus,Leaf_Mold,99.97,NO
+Tomato leaf mosaic virus (29).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (29).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf mosaic virus (3).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (3).jpg,Mosaic_virus,Late_blight,99.17,NO
+Tomato leaf mosaic virus (30).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (30).jpg,Mosaic_virus,Leaf_Mold,98.94,NO
+Tomato leaf mosaic virus (31).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (31).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf mosaic virus (32).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (32).jpg,Mosaic_virus,Late_blight,100.00,NO
+Tomato leaf mosaic virus (33).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (33).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,94.41,NO
+Tomato leaf mosaic virus (34).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (34).jpg,Mosaic_virus,Late_blight,69.06,NO
+Tomato leaf mosaic virus (35).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (35).jpg,Mosaic_virus,Late_blight,78.78,NO
+Tomato leaf mosaic virus (36).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (36).jpg,Mosaic_virus,Bacterial_spot,82.50,NO
+Tomato leaf mosaic virus (37).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (37).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,62.97,NO
+Tomato leaf mosaic virus (38).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (38).jpg,Mosaic_virus,Late_blight,100.00,NO
+Tomato leaf mosaic virus (39).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (39).jpg,Mosaic_virus,Late_blight,56.93,NO
+Tomato leaf mosaic virus (4).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (4).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,99.92,NO
+Tomato leaf mosaic virus (40).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (40).jpg,Mosaic_virus,Late_blight,99.75,NO
+Tomato leaf mosaic virus (41).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (41).jpg,Mosaic_virus,Leaf_Mold,100.00,NO
+Tomato leaf mosaic virus (42).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (42).jpg,Mosaic_virus,Late_blight,100.00,NO
+Tomato leaf mosaic virus (43).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (43).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,99.67,NO
+Tomato leaf mosaic virus (44).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (44).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf mosaic virus (5).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (5).jpg,Mosaic_virus,Leaf_Mold,100.00,NO
+Tomato leaf mosaic virus (6).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (6).jpg,Mosaic_virus,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf mosaic virus (7).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (7).jpg,Mosaic_virus,Bacterial_spot,54.49,NO
+Tomato leaf mosaic virus (8).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (8).jpg,Mosaic_virus,Late_blight,99.89,NO
+Tomato leaf mosaic virus (9).jpg,2_normalized_data\test1\Mosaic_virus\Tomato leaf mosaic virus (9).jpg,Mosaic_virus,Late_blight,77.05,NO
+Tomato Septoria leaf spot (1).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (1).jpg,Septoria_leaf_spot,Septoria_leaf_spot,69.52,YES
+Tomato Septoria leaf spot (1).png,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (1).png,Septoria_leaf_spot,Bacterial_spot,99.79,NO
+Tomato Septoria leaf spot (10).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (10).jpg,Septoria_leaf_spot,Bacterial_spot,96.44,NO
+Tomato Septoria leaf spot (100).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (100).jpg,Septoria_leaf_spot,Late_blight,64.86,NO
+Tomato Septoria leaf spot (101).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (101).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (102).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (102).jpg,Septoria_leaf_spot,Bacterial_spot,83.92,NO
+Tomato Septoria leaf spot (103).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (103).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (104).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (104).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (105).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (105).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (106).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (106).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (107).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (107).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (108).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (108).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (109).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (109).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (11).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (11).jpg,Septoria_leaf_spot,Septoria_leaf_spot,96.25,YES
+Tomato Septoria leaf spot (110).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (110).jpg,Septoria_leaf_spot,Bacterial_spot,93.40,NO
+Tomato Septoria leaf spot (111).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (111).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (112).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (112).jpg,Septoria_leaf_spot,Bacterial_spot,58.33,NO
+Tomato Septoria leaf spot (113).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (113).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.96,YES
+Tomato Septoria leaf spot (114).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (114).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (115).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (115).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.92,YES
+Tomato Septoria leaf spot (116).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (116).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (117).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (117).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (118).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (118).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (119).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (119).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (12).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (12).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (120).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (120).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (121).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (121).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (122).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (122).jpg,Septoria_leaf_spot,Yellow_Leaf_Curl_Virus,99.25,NO
+Tomato Septoria leaf spot (123).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (123).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (124).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (124).jpg,Septoria_leaf_spot,Late_blight,98.74,NO
+Tomato Septoria leaf spot (125).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (125).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.98,YES
+Tomato Septoria leaf spot (126).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (126).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (127).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (127).jpg,Septoria_leaf_spot,Septoria_leaf_spot,71.92,YES
+Tomato Septoria leaf spot (128).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (128).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (129).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (129).jpg,Septoria_leaf_spot,Septoria_leaf_spot,93.17,YES
+Tomato Septoria leaf spot (13).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (13).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (130).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (130).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.29,YES
+Tomato Septoria leaf spot (131).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (131).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (132).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (132).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (133).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (133).jpg,Septoria_leaf_spot,Late_blight,100.00,NO
+Tomato Septoria leaf spot (134).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (134).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.72,YES
+Tomato Septoria leaf spot (135).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (135).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (136).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (136).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (14).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (14).jpg,Septoria_leaf_spot,Late_blight,99.04,NO
+Tomato Septoria leaf spot (15).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (15).jpg,Septoria_leaf_spot,Late_blight,99.93,NO
+Tomato Septoria leaf spot (16).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (16).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (17).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (17).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.99,YES
+Tomato Septoria leaf spot (18).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (18).jpg,Septoria_leaf_spot,Leaf_Mold,99.87,NO
+Tomato Septoria leaf spot (19).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (19).jpg,Septoria_leaf_spot,Septoria_leaf_spot,97.89,YES
+Tomato Septoria leaf spot (2).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (2).jpg,Septoria_leaf_spot,Late_blight,96.07,NO
+Tomato Septoria leaf spot (20).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (20).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.97,YES
+Tomato Septoria leaf spot (21).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (21).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (22).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (22).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (23).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (23).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (24).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (24).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (25).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (25).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (26).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (26).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (27).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (27).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (28).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (28).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (29).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (29).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (3).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (3).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (30).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (30).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (31).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (31).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (32).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (32).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (33).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (33).jpg,Septoria_leaf_spot,Septoria_leaf_spot,92.74,YES
+Tomato Septoria leaf spot (34).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (34).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.82,YES
+Tomato Septoria leaf spot (35).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (35).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.84,YES
+Tomato Septoria leaf spot (36).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (36).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (37).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (37).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (38).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (38).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (39).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (39).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (4).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (4).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (40).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (40).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.92,YES
+Tomato Septoria leaf spot (41).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (41).jpg,Septoria_leaf_spot,Septoria_leaf_spot,97.00,YES
+Tomato Septoria leaf spot (42).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (42).jpg,Septoria_leaf_spot,Septoria_leaf_spot,97.21,YES
+Tomato Septoria leaf spot (43).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (43).jpg,Septoria_leaf_spot,Bacterial_spot,75.94,NO
+Tomato Septoria leaf spot (44).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (44).jpg,Septoria_leaf_spot,Late_blight,99.98,NO
+Tomato Septoria leaf spot (45).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (45).jpg,Septoria_leaf_spot,Septoria_leaf_spot,83.25,YES
+Tomato Septoria leaf spot (46).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (46).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (47).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (47).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (48).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (48).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (49).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (49).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (5).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (5).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (50).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (50).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (51).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (51).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (52).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (52).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (53).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (53).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.99,YES
+Tomato Septoria leaf spot (54).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (54).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (55).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (55).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (56).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (56).jpg,Septoria_leaf_spot,Yellow_Leaf_Curl_Virus,83.57,NO
+Tomato Septoria leaf spot (57).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (57).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (58).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (58).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (59).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (59).jpg,Septoria_leaf_spot,Late_blight,99.06,NO
+Tomato Septoria leaf spot (6).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (6).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (60).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (60).jpg,Septoria_leaf_spot,Septoria_leaf_spot,89.16,YES
+Tomato Septoria leaf spot (61).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (61).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (62).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (62).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (63).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (63).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (64).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (64).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.98,YES
+Tomato Septoria leaf spot (65).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (65).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (66).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (66).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (67).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (67).jpg,Septoria_leaf_spot,Bacterial_spot,98.49,NO
+Tomato Septoria leaf spot (68).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (68).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (69).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (69).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (7).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (7).jpg,Septoria_leaf_spot,Late_blight,99.88,NO
+Tomato Septoria leaf spot (70).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (70).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (71).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (71).jpg,Septoria_leaf_spot,Late_blight,50.62,NO
+Tomato Septoria leaf spot (72).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (72).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (73).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (73).jpg,Septoria_leaf_spot,Late_blight,99.89,NO
+Tomato Septoria leaf spot (74).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (74).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (75).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (75).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (76).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (76).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (77).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (77).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.98,YES
+Tomato Septoria leaf spot (78).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (78).jpg,Septoria_leaf_spot,Bacterial_spot,88.10,NO
+Tomato Septoria leaf spot (79).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (79).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.60,YES
+Tomato Septoria leaf spot (8).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (8).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (80).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (80).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (81).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (81).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (82).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (82).jpg,Septoria_leaf_spot,Septoria_leaf_spot,99.49,YES
+Tomato Septoria leaf spot (83).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (83).jpg,Septoria_leaf_spot,Septoria_leaf_spot,98.92,YES
+Tomato Septoria leaf spot (84).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (84).jpg,Septoria_leaf_spot,Late_blight,99.57,NO
+Tomato Septoria leaf spot (85).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (85).jpg,Septoria_leaf_spot,Bacterial_spot,99.90,NO
+Tomato Septoria leaf spot (86).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (86).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (87).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (87).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (88).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (88).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (89).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (89).jpg,Septoria_leaf_spot,Late_blight,100.00,NO
+Tomato Septoria leaf spot (9).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (9).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (90).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (90).jpg,Septoria_leaf_spot,Bacterial_spot,100.00,NO
+Tomato Septoria leaf spot (91).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (91).jpg,Septoria_leaf_spot,Septoria_leaf_spot,68.63,YES
+Tomato Septoria leaf spot (92).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (92).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (93).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (93).jpg,Septoria_leaf_spot,Late_blight,69.18,NO
+Tomato Septoria leaf spot (94).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (94).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (95).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (95).jpg,Septoria_leaf_spot,Septoria_leaf_spot,92.73,YES
+Tomato Septoria leaf spot (96).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (96).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato Septoria leaf spot (97).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (97).jpg,Septoria_leaf_spot,Leaf_Mold,99.85,NO
+Tomato Septoria leaf spot (98).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (98).jpg,Septoria_leaf_spot,Septoria_leaf_spot,94.01,YES
+Tomato Septoria leaf spot (99).jpg,2_normalized_data\test1\Septoria_leaf_spot\Tomato Septoria leaf spot (99).jpg,Septoria_leaf_spot,Septoria_leaf_spot,100.00,YES
+Tomato leaf yellow virus (1).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (1).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (10).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (10).jpg,Yellow_Leaf_Curl_Virus,Leaf_Mold,99.95,NO
+Tomato leaf yellow virus (11).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (11).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (12).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (12).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (13).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (13).jpg,Yellow_Leaf_Curl_Virus,Late_blight,100.00,NO
+Tomato leaf yellow virus (14).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (14).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (15).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (15).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (16).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (16).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (17).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (17).jpg,Yellow_Leaf_Curl_Virus,Late_blight,100.00,NO
+Tomato leaf yellow virus (18).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (18).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (19).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (19).jpg,Yellow_Leaf_Curl_Virus,Late_blight,100.00,NO
+Tomato leaf yellow virus (2).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (2).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,98.48,YES
+Tomato leaf yellow virus (20).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (20).jpg,Yellow_Leaf_Curl_Virus,Late_blight,99.98,NO
+Tomato leaf yellow virus (21).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (21).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,97.78,YES
+Tomato leaf yellow virus (22).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (22).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (23).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (23).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,99.96,YES
+Tomato leaf yellow virus (24).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (24).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (25).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (25).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (26).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (26).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (27).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (27).jpg,Yellow_Leaf_Curl_Virus,Late_blight,99.98,NO
+Tomato leaf yellow virus (28).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (28).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (29).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (29).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (3).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (3).jpg,Yellow_Leaf_Curl_Virus,Late_blight,99.83,NO
+Tomato leaf yellow virus (30).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (30).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (31).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (31).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (32).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (32).jpg,Yellow_Leaf_Curl_Virus,Septoria_leaf_spot,51.52,NO
+Tomato leaf yellow virus (33).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (33).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (34).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (34).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,99.99,YES
+Tomato leaf yellow virus (35).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (35).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (36).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (36).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (37).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (37).jpg,Yellow_Leaf_Curl_Virus,Late_blight,60.72,NO
+Tomato leaf yellow virus (38).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (38).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,96.71,YES
+Tomato leaf yellow virus (39).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (39).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,99.05,YES
+Tomato leaf yellow virus (4).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (4).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,99.96,YES
+Tomato leaf yellow virus (40).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (40).jpg,Yellow_Leaf_Curl_Virus,Late_blight,100.00,NO
+Tomato leaf yellow virus (41).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (41).jpg,Yellow_Leaf_Curl_Virus,Late_blight,99.96,NO
+Tomato leaf yellow virus (42).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (42).jpg,Yellow_Leaf_Curl_Virus,Late_blight,99.69,NO
+Tomato leaf yellow virus (43).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (43).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (44).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (44).jpg,Yellow_Leaf_Curl_Virus,Late_blight,100.00,NO
+Tomato leaf yellow virus (45).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (45).jpg,Yellow_Leaf_Curl_Virus,Late_blight,100.00,NO
+Tomato leaf yellow virus (46).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (46).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,99.98,YES
+Tomato leaf yellow virus (47).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (47).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (48).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (48).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (49).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (49).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (5).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (5).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (50).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (50).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,99.95,YES
+Tomato leaf yellow virus (51).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (51).jpg,Yellow_Leaf_Curl_Virus,Late_blight,100.00,NO
+Tomato leaf yellow virus (52).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (52).jpg,Yellow_Leaf_Curl_Virus,Late_blight,99.99,NO
+Tomato leaf yellow virus (53).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (53).jpg,Yellow_Leaf_Curl_Virus,Late_blight,88.08,NO
+Tomato leaf yellow virus (54).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (54).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (55).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (55).jpg,Yellow_Leaf_Curl_Virus,Late_blight,99.91,NO
+Tomato leaf yellow virus (56).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (56).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,99.45,YES
+Tomato leaf yellow virus (57).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (57).jpg,Yellow_Leaf_Curl_Virus,Bacterial_spot,86.32,NO
+Tomato leaf yellow virus (58).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (58).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (59).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (59).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (6).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (6).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,99.99,YES
+Tomato leaf yellow virus (60).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (60).jpg,Yellow_Leaf_Curl_Virus,Late_blight,97.55,NO
+Tomato leaf yellow virus (61).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (61).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (62).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (62).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,99.97,YES
+Tomato leaf yellow virus (63).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (63).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (64).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (64).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (65).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (65).jpg,Yellow_Leaf_Curl_Virus,Late_blight,100.00,NO
+Tomato leaf yellow virus (66).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (66).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (67).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (67).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (68).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (68).jpg,Yellow_Leaf_Curl_Virus,Late_blight,99.50,NO
+Tomato leaf yellow virus (69).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (69).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (7).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (7).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (8).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (8).jpg,Yellow_Leaf_Curl_Virus,Yellow_Leaf_Curl_Virus,100.00,YES
+Tomato leaf yellow virus (9).jpg,2_normalized_data\test1\Yellow_Leaf_Curl_Virus\Tomato leaf yellow virus (9).jpg,Yellow_Leaf_Curl_Virus,Leaf_Mold,100.00,NO
+Tomato leaf (1).jpg,2_normalized_data\test1\healthy\Tomato leaf (1).jpg,healthy,Late_blight,100.00,NO
+Tomato leaf (10).jpg,2_normalized_data\test1\healthy\Tomato leaf (10).jpg,healthy,healthy,53.40,YES
+Tomato leaf (11).jpg,2_normalized_data\test1\healthy\Tomato leaf (11).jpg,healthy,Bacterial_spot,99.71,NO
+Tomato leaf (12).jpg,2_normalized_data\test1\healthy\Tomato leaf (12).jpg,healthy,Late_blight,85.20,NO
+Tomato leaf (13).jpg,2_normalized_data\test1\healthy\Tomato leaf (13).jpg,healthy,Bacterial_spot,99.99,NO
+Tomato leaf (14).jpg,2_normalized_data\test1\healthy\Tomato leaf (14).jpg,healthy,Late_blight,60.83,NO
+Tomato leaf (15).jpg,2_normalized_data\test1\healthy\Tomato leaf (15).jpg,healthy,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf (16).jpg,2_normalized_data\test1\healthy\Tomato leaf (16).jpg,healthy,Late_blight,97.72,NO
+Tomato leaf (17).jpg,2_normalized_data\test1\healthy\Tomato leaf (17).jpg,healthy,Late_blight,100.00,NO
+Tomato leaf (18).jpg,2_normalized_data\test1\healthy\Tomato leaf (18).jpg,healthy,Late_blight,59.63,NO
+Tomato leaf (19).jpg,2_normalized_data\test1\healthy\Tomato leaf (19).jpg,healthy,Late_blight,99.45,NO
+Tomato leaf (2).jpg,2_normalized_data\test1\healthy\Tomato leaf (2).jpg,healthy,Late_blight,99.99,NO
+Tomato leaf (20).jpg,2_normalized_data\test1\healthy\Tomato leaf (20).jpg,healthy,Septoria_leaf_spot,99.50,NO
+Tomato leaf (21).jpg,2_normalized_data\test1\healthy\Tomato leaf (21).jpg,healthy,Late_blight,44.08,NO
+Tomato leaf (22).jpg,2_normalized_data\test1\healthy\Tomato leaf (22).jpg,healthy,Late_blight,99.84,NO
+Tomato leaf (23).jpg,2_normalized_data\test1\healthy\Tomato leaf (23).jpg,healthy,Leaf_Mold,99.92,NO
+Tomato leaf (24).jpg,2_normalized_data\test1\healthy\Tomato leaf (24).jpg,healthy,Septoria_leaf_spot,67.22,NO
+Tomato leaf (25).jpg,2_normalized_data\test1\healthy\Tomato leaf (25).jpg,healthy,healthy,99.93,YES
+Tomato leaf (26).jpg,2_normalized_data\test1\healthy\Tomato leaf (26).jpg,healthy,Bacterial_spot,100.00,NO
+Tomato leaf (27).jpg,2_normalized_data\test1\healthy\Tomato leaf (27).jpg,healthy,Late_blight,99.97,NO
+Tomato leaf (28).jpg,2_normalized_data\test1\healthy\Tomato leaf (28).jpg,healthy,Late_blight,97.47,NO
+Tomato leaf (29).jpg,2_normalized_data\test1\healthy\Tomato leaf (29).jpg,healthy,Late_blight,100.00,NO
+Tomato leaf (3).jpg,2_normalized_data\test1\healthy\Tomato leaf (3).jpg,healthy,Late_blight,99.50,NO
+Tomato leaf (30).jpg,2_normalized_data\test1\healthy\Tomato leaf (30).jpg,healthy,Late_blight,99.99,NO
+Tomato leaf (31).jpg,2_normalized_data\test1\healthy\Tomato leaf (31).jpg,healthy,Yellow_Leaf_Curl_Virus,82.90,NO
+Tomato leaf (32).jpg,2_normalized_data\test1\healthy\Tomato leaf (32).jpg,healthy,Bacterial_spot,54.29,NO
+Tomato leaf (33).jpg,2_normalized_data\test1\healthy\Tomato leaf (33).jpg,healthy,Leaf_Mold,100.00,NO
+Tomato leaf (34).jpg,2_normalized_data\test1\healthy\Tomato leaf (34).jpg,healthy,Late_blight,100.00,NO
+Tomato leaf (35).jpg,2_normalized_data\test1\healthy\Tomato leaf (35).jpg,healthy,Late_blight,100.00,NO
+Tomato leaf (36).jpg,2_normalized_data\test1\healthy\Tomato leaf (36).jpg,healthy,Yellow_Leaf_Curl_Virus,99.85,NO
+Tomato leaf (37).jpg,2_normalized_data\test1\healthy\Tomato leaf (37).jpg,healthy,healthy,99.99,YES
+Tomato leaf (38).jpg,2_normalized_data\test1\healthy\Tomato leaf (38).jpg,healthy,Late_blight,100.00,NO
+Tomato leaf (39).jpg,2_normalized_data\test1\healthy\Tomato leaf (39).jpg,healthy,healthy,99.93,YES
+Tomato leaf (4).jpg,2_normalized_data\test1\healthy\Tomato leaf (4).jpg,healthy,Bacterial_spot,99.98,NO
+Tomato leaf (40).jpg,2_normalized_data\test1\healthy\Tomato leaf (40).jpg,healthy,Late_blight,98.72,NO
+Tomato leaf (41).jpg,2_normalized_data\test1\healthy\Tomato leaf (41).jpg,healthy,Late_blight,97.20,NO
+Tomato leaf (42).jpg,2_normalized_data\test1\healthy\Tomato leaf (42).jpg,healthy,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf (43).jpg,2_normalized_data\test1\healthy\Tomato leaf (43).jpg,healthy,Leaf_Mold,100.00,NO
+Tomato leaf (44).jpg,2_normalized_data\test1\healthy\Tomato leaf (44).jpg,healthy,Late_blight,49.30,NO
+Tomato leaf (45).jpg,2_normalized_data\test1\healthy\Tomato leaf (45).jpg,healthy,Yellow_Leaf_Curl_Virus,99.94,NO
+Tomato leaf (46).jpg,2_normalized_data\test1\healthy\Tomato leaf (46).jpg,healthy,healthy,34.77,YES
+Tomato leaf (47).jpg,2_normalized_data\test1\healthy\Tomato leaf (47).jpg,healthy,Yellow_Leaf_Curl_Virus,100.00,NO
+Tomato leaf (48).jpg,2_normalized_data\test1\healthy\Tomato leaf (48).jpg,healthy,Yellow_Leaf_Curl_Virus,95.41,NO
+Tomato leaf (49).jpg,2_normalized_data\test1\healthy\Tomato leaf (49).jpg,healthy,Late_blight,90.14,NO
+Tomato leaf (5).jpg,2_normalized_data\test1\healthy\Tomato leaf (5).jpg,healthy,Late_blight,93.86,NO
+Tomato leaf (50).jpg,2_normalized_data\test1\healthy\Tomato leaf (50).jpg,healthy,Bacterial_spot,81.27,NO
+Tomato leaf (51).jpg,2_normalized_data\test1\healthy\Tomato leaf (51).jpg,healthy,healthy,100.00,YES
+Tomato leaf (52).jpg,2_normalized_data\test1\healthy\Tomato leaf (52).jpg,healthy,Yellow_Leaf_Curl_Virus,81.67,NO
+Tomato leaf (53).jpg,2_normalized_data\test1\healthy\Tomato leaf (53).jpg,healthy,Yellow_Leaf_Curl_Virus,95.06,NO
+Tomato leaf (54).jpg,2_normalized_data\test1\healthy\Tomato leaf (54).jpg,healthy,Late_blight,99.97,NO
+Tomato leaf (6).jpg,2_normalized_data\test1\healthy\Tomato leaf (6).jpg,healthy,Late_blight,100.00,NO
+Tomato leaf (7).jpg,2_normalized_data\test1\healthy\Tomato leaf (7).jpg,healthy,Yellow_Leaf_Curl_Virus,58.56,NO
+Tomato leaf (8).jpg,2_normalized_data\test1\healthy\Tomato leaf (8).jpg,healthy,Late_blight,99.77,NO
+Tomato leaf (9).jpg,2_normalized_data\test1\healthy\Tomato leaf (9).jpg,healthy,Late_blight,91.77,NO

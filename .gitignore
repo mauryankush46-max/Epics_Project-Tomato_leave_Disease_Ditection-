@@ -1,0 +1,23 @@
+﻿# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Datasets & processed data
+1_resized_data/
+2_normalized_data/
+3_augmented_data/
+4_balanced_data/
+data/
+data_cropped/
+sam2_segmented_data/
+yolo11_data/
+test1_controlled_env/
+
+# Models & training outputs
+model/
+leaf_training_runs/
+sam2_b.pt
+yolo11n.pt
+*.pt
