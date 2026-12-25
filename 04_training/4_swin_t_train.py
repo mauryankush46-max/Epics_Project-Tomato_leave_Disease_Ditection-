@@ -1,11 +1,14 @@
 import os
 import time
 import json
+from pathlib import Path
 import torch
 import torch.nn as nn
 from torchvision import datasets, transforms, models
 from torch.utils.data import DataLoader
 import matplotlib.pyplot as plt
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # ==========================================
 # 1. HARDWARE SETUP
@@ -20,20 +23,20 @@ def setup_hardware():
 DEVICE = setup_hardware()
 
 # ==========================================
-# 2. DEDICATED SAVE PATHS (PROTECTS ALL OTHER MODELS)
+# 2. DEDICATED SEPARATE PATHS (PROTECTS ALL OTHER MODELS)
 # ==========================================
-TRAIN_DIR = "4_balanced_data/train"
-VAL_DIR = "2_normalized_data/test"          # Evaluates generalization every epoch
-MODEL_SAVE_DIR = "model"
+TRAIN_DIR = str(PROJECT_ROOT / "4_balanced_data" / "train")
+VAL_DIR = str(PROJECT_ROOT / "2_normalized_data" / "test")          # Evaluates generalization after every epoch
+MODEL_SAVE_DIR = str(PROJECT_ROOT / "model")
 
-# Dedicated safe filenames:
-MODEL_SAVE_PATH = os.path.join(MODEL_SAVE_DIR, "convnext_small_80pct_best.pth")
-CLASS_NAMES_FILE = os.path.join(MODEL_SAVE_DIR, "convnext_small_80pct_class_names.txt")
-HISTORY_JSON_PATH = os.path.join(MODEL_SAVE_DIR, "convnext_80pct_training_history.json")
-FITTING_GRAPH_PATH = os.path.join(MODEL_SAVE_DIR, "convnext_80pct_fitting_curves.png")
+# Dedicated Swin-T filenames:
+MODEL_SAVE_PATH = os.path.join(MODEL_SAVE_DIR, "swin_t_best.pth")
+CLASS_NAMES_FILE = os.path.join(MODEL_SAVE_DIR, "swin_t_class_names.txt")
+HISTORY_JSON_PATH = os.path.join(MODEL_SAVE_DIR, "swin_t_training_history.json")
+FITTING_GRAPH_PATH = os.path.join(MODEL_SAVE_DIR, "swin_t_fitting_curves.png")
 
-INPUT_SIZE = (224, 224)
-BATCH_SIZE = 32         # Safe for 6GB VRAM with AMP
+INPUT_SIZE = (224, 224) # Standard Swin-T window patch resolution
+BATCH_SIZE = 32         # Comfortable ~3GB VRAM footprint on RTX 4050
 LEARNING_RATE = 3e-4
 WEIGHT_DECAY = 1e-4
 EPOCHS = 20
@@ -41,48 +44,18 @@ WARMUP_EPOCHS = 3
 
 
 # ==========================================
-# 3. BUILD CONVNEXT & FREEZE FIRST 20% OF LAYERS
+# 3. BUILD SWIN-T (SHIFTED WINDOW TRANSFORMER)
 # ==========================================
-def build_convnext_80pct(num_classes=9):
-    print("\n[*] Initializing ConvNeXt-Small backbone...")
-    model = models.convnext_small(weights=models.ConvNeXt_Small_Weights.DEFAULT)
+def build_swin_t(num_classes=9):
+    print("\n[*] Initializing Swin Transformer Tiny (Shifted Window Self-Attention)...")
+    model = models.swin_t(weights=models.Swin_T_Weights.DEFAULT)
 
-    # Reconstruct classifier head
-    in_features = model.classifier[2].in_features
-    model.classifier[2] = nn.Sequential(
+    # In Swin-T, the classification head is model.head
+    in_features = model.head.in_features
+    model.head = nn.Sequential(
         nn.Dropout(p=0.3),
         nn.Linear(in_features, num_classes)
     )
-
-    # ----------------------------------------------------
-    # FREEZE FIRST 20% OF LAYERS, ACTIVATE TOP 80%
-    # ----------------------------------------------------
-    named_params = list(model.named_parameters())
-    total_layers = len(named_params)
-    freeze_limit = int(0.20 * total_layers)   # First 20% frozen
-
-    frozen_layers, trainable_layers = 0, 0
-    frozen_param_count, trainable_param_count = 0, 0
-
-    for idx, (name, param) in enumerate(named_params):
-        if idx < freeze_limit:
-            param.requires_grad = False
-            frozen_layers += 1
-            frozen_param_count += param.numel()
-        else:
-            param.requires_grad = True
-            trainable_layers += 1
-            trainable_param_count += param.numel()
-
-    print("=" * 65)
-    print("      CONVNEXT-SMALL 80% LAYER TRAINING CONFIGURATION")
-    print("=" * 65)
-    print(f"Total Parameter Tensors : {total_layers}")
-    print(f"Frozen Layers (Bottom 20%): {frozen_layers} tensors ({frozen_param_count:,} params)")
-    print(f"Active Layers (Top 80%)   : {trainable_layers} tensors ({trainable_param_count:,} params)")
-    print(f"Active Percentage        : {(trainable_layers / total_layers) * 100.0:.1f}%")
-    print("=" * 65 + "\n")
-
     return model.to(DEVICE)
 
 
@@ -96,7 +69,7 @@ def load_data():
     ])
 
     if not os.path.exists(TRAIN_DIR):
-        raise FileNotFoundError(f"Training folder '{TRAIN_DIR}' not found!")
+        raise FileNotFoundError(f"Training directory '{TRAIN_DIR}' not found!")
 
     train_dataset = datasets.ImageFolder(TRAIN_DIR, transform=transform)
     class_names = train_dataset.classes
@@ -130,7 +103,7 @@ def load_data():
 
 
 # ==========================================
-# 5. DIAGNOSTIC FITTING GRAPH GENERATOR
+# 5. DIAGNOSTIC FITTING GRAPH ENGINE
 # ==========================================
 def plot_fitting_curves(history, save_path):
     epochs = list(range(1, len(history["train_loss"]) + 1))
@@ -138,7 +111,6 @@ def plot_fitting_curves(history, save_path):
         return
 
     has_val = len(history.get("val_loss", [])) == len(epochs)
-
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15, 6))
 
     # 1. Loss Fitting Curve
@@ -175,16 +147,16 @@ def plot_fitting_curves(history, save_path):
     loss_gap = latest_val_loss - latest_train_loss
 
     if latest_val_acc < 70.0 and latest_train_loss > 1.0:
-        verdict = "DIAGNOSTIC STATUS: UNDERFITTING (Model needs more training or higher capacity)"
+        verdict = "DIAGNOSTIC STATUS: UNDERFITTING (Model needs more training)"
         verdict_color = "#c0392b"
     elif loss_gap > 0.6 or (latest_train_acc - latest_val_acc) > 12.0:
-        verdict = f"DIAGNOSTIC STATUS: OVERFITTING (Val Loss diverging; Gap: {loss_gap:.2f})"
+        verdict = f"DIAGNOSTIC STATUS: OVERFITTING (Validation diverging; Gap: {loss_gap:.2f})"
         verdict_color = "#d35400"
     else:
         verdict = f"DIAGNOSTIC STATUS: BEST FITTED (Optimal Generalization | Val Acc: {latest_val_acc:.1f}%)"
         verdict_color = "#27ae60"
 
-    fig.suptitle(f"ConvNeXt-Small (80% Layers Active) Training Diagnostics\n{verdict}",
+    fig.suptitle(f"Swin-Transformer (Swin-T) Training Diagnostics\n{verdict}",
                  fontsize=13, fontweight="bold", color=verdict_color, y=1.02)
 
     plt.tight_layout()
@@ -193,11 +165,11 @@ def plot_fitting_curves(history, save_path):
 
 
 # ==========================================
-# 6. TURBO-CHARGED TRAINING LOOP
+# 6. TURBO-CHARGED TRAINING & VALIDATION LOOP
 # ==========================================
 def main():
     print("\n" + "=" * 65)
-    print("   CONVNEXT-SMALL 80% LAYER TRAINING (AMP + FITTING DIAGNOSTIC)")
+    print("      SWIN TRANSFORMER (SWIN-T) FAST TRAINING (AMP FP16)")
     print("=" * 65)
 
     if torch.cuda.is_available():
@@ -207,30 +179,28 @@ def main():
     else:
         print("[!] Running on CPU")
 
-    print(f"Architecture     : ConvNeXt-Small (80% Layers Active)")
+    print(f"Architecture     : Swin Transformer Tiny (Swin-T, 28M params)")
     print(f"Resolution       : {INPUT_SIZE[0]} x {INPUT_SIZE[1]}")
     print(f"Batch size       : {BATCH_SIZE}")
     print(f"Mixed Precision  : FP16 AMP Enabled")
     print(f"Target epochs    : {EPOCHS}")
-    print(f"Model save path  : {MODEL_SAVE_PATH}")
+    print(f"Model destination: {MODEL_SAVE_PATH}")
     print(f"Fitting graph    : {FITTING_GRAPH_PATH}")
     print("=" * 65)
 
     os.makedirs(MODEL_SAVE_DIR, exist_ok=True)
     train_loader, val_loader, class_names = load_data()
 
+    # Save class names under dedicated Swin-T file
     with open(CLASS_NAMES_FILE, "w") as f:
         for c in class_names:
             f.write(f"{c}\n")
 
-    # Build model with 80% layers active
-    model = build_convnext_80pct(num_classes=len(class_names))
+    model = build_swin_t(num_classes=len(class_names))
     criterion = nn.CrossEntropyLoss()
 
-    # Pass ONLY trainable parameters (80%) to optimizer
-    trainable_params = [p for p in model.parameters() if p.requires_grad]
     optimizer = torch.optim.AdamW(
-        trainable_params,
+        model.parameters(),
         lr=LEARNING_RATE,
         weight_decay=WEIGHT_DECAY
     )
@@ -250,7 +220,7 @@ def main():
     history = {"train_loss": [], "train_acc": [], "val_loss": [], "val_acc": []}
 
     if os.path.exists(MODEL_SAVE_PATH):
-        print(f"\n[*] Found existing checkpoint: '{MODEL_SAVE_PATH}'")
+        print(f"\n[*] Found existing Swin-T checkpoint: '{MODEL_SAVE_PATH}'")
         try:
             checkpoint = torch.load(MODEL_SAVE_PATH, map_location=DEVICE)
             model.load_state_dict(checkpoint["model_state_dict"])
@@ -278,20 +248,20 @@ def main():
             print(f"[!] Warning: Could not restore checkpoint ({e}). Starting fresh from Epoch 1.\n")
             start_epoch = 1
     else:
-        print("[*] No existing 80%-layer checkpoint found. Starting fresh from Epoch 1.\n")
+        print("[*] No existing Swin-T checkpoint found. Starting fresh from Epoch 1.\n")
 
     if start_epoch > EPOCHS:
-        print(f"[+] Training already complete for all {EPOCHS} epochs!")
+        print(f"[+] Model has already completed all {EPOCHS} epochs! Training is done.")
         return
 
     total_batches = len(train_loader)
-    print(f"[*] Launching training loop from Epoch {start_epoch} to {EPOCHS}...\n")
+    print(f"[*] Launching Swin-T training loop from Epoch {start_epoch} to {EPOCHS}...\n")
 
     for epoch in range(start_epoch, EPOCHS + 1):
         epoch_start = time.time()
 
         # ------------------------------------------
-        # 1. TRAINING PHASE (80% Active Layers)
+        # 1. TRAINING PHASE
         # ------------------------------------------
         model.train()
         running_loss, running_correct, total = 0.0, 0, 0
@@ -302,6 +272,7 @@ def main():
 
             optimizer.zero_grad(set_to_none=True)
 
+            # --- TENSOR CORE FP16 ACCELERATION ---
             if scaler is not None:
                 with torch.amp.autocast('cuda'):
                     outputs = model(images)
@@ -324,7 +295,7 @@ def main():
             # Heartbeat print every 1000 batches
             if batch_idx % 1000 == 0 or batch_idx == total_batches:
                 curr_acc = (running_correct / total) * 100.0
-                print(f"  [Epoch {epoch:02d} | Batch {batch_idx:04d}/{total_batches}] Loss: {loss.item():.4f} | Running Acc: {curr_acc:.2f}%")
+                print(f"  [Epoch {epoch:02d} | Batch {batch_idx:04d}/{total_batches}] Batch Loss: {loss.item():.4f} | Running Acc: {curr_acc:.2f}%")
 
         scheduler.step()
 
@@ -333,7 +304,7 @@ def main():
         current_lr = optimizer.param_groups[0]["lr"]
 
         # ------------------------------------------
-        # 2. VALIDATION PHASE
+        # 2. VALIDATION PHASE (FOR FITTING GRAPH)
         # ------------------------------------------
         val_loss, val_acc = 0.0, 0.0
         if val_loader is not None:
@@ -393,7 +364,7 @@ def main():
 
             torch.save({
                 "epoch": epoch,
-                "arch": "convnext_small_80pct",
+                "arch": "swin_t",
                 "model_state_dict": model.state_dict(),
                 "optimizer_state_dict": optimizer.state_dict(),
                 "scheduler_state_dict": scheduler.state_dict(),
@@ -405,18 +376,18 @@ def main():
                 "history": history,
                 "class_names": class_names
             }, MODEL_SAVE_PATH)
-            print(" -> [BEST 80% MODEL SAVED]")
+            print(" -> [BEST SWIN-T MODEL SAVED]")
         else:
             print()
         print(f"   [+] Fitting curves updated: '{FITTING_GRAPH_PATH}'\n")
 
     print("\n" + "=" * 65)
-    print(f"[+] CONVNEXT-SMALL (80% LAYERS) TRAINING COMPLETE!")
-    print(f"[+] Best Accuracy  : {best_acc:.2f}%")
-    print(f"[+] Lowest Loss    : {best_loss:.4f}")
-    print(f"[+] Saved Checkpoint: {MODEL_SAVE_PATH}")
-    print(f"[+] Fitting Graph  : {FITTING_GRAPH_PATH}")
-    print(f"[+] Raw Data JSON  : {HISTORY_JSON_PATH}")
+    print(f"[+] SWIN TRANSFORMER (SWIN-T) TRAINING COMPLETE!")
+    print(f"[+] Best Accuracy   : {best_acc:.2f}%")
+    print(f"[+] Lowest Loss     : {best_loss:.4f}")
+    print(f"[+] Saved Weights   : {MODEL_SAVE_PATH}")
+    print(f"[+] Fitting Graph   : {FITTING_GRAPH_PATH}")
+    print(f"[+] Raw Data JSON   : {HISTORY_JSON_PATH}")
     print("=" * 65 + "\n")
 
 

@@ -469,11 +469,14 @@
 import os
 import time
 import json
+from pathlib import Path
 import torch
 import torch.nn as nn
 from torchvision import datasets, transforms, models
 from torch.utils.data import DataLoader
 import matplotlib.pyplot as plt
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # ==========================================
 # 1. HARDWARE SETUP
@@ -490,9 +493,9 @@ DEVICE = setup_hardware()
 # ==========================================
 # 2. DEDICATED SAVE PATHS & CONFIGURATION
 # ==========================================
-TRAIN_DIR = "4_balanced_data/train"
-VAL_DIR = "2_normalized_data/test"          # Used for validation & fitting curve
-MODEL_SAVE_DIR = "model"
+TRAIN_DIR = str(PROJECT_ROOT / "4_balanced_data" / "train")
+VAL_DIR = str(PROJECT_ROOT / "2_normalized_data" / "test")          # Used for validation & fitting curve
+MODEL_SAVE_DIR = str(PROJECT_ROOT / "model")
 
 MODEL_SAVE_PATH = os.path.join(MODEL_SAVE_DIR, "convnext_small_224_best.pth")
 CLASS_NAMES_FILE = os.path.join(MODEL_SAVE_DIR, "convnext_small_class_names.txt")

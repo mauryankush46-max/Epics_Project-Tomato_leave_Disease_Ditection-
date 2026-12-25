@@ -1,9 +1,12 @@
 import os
 import time
+from pathlib import Path
 import torch
 import torch.nn as nn
 from torchvision import datasets, transforms, models
 from torch.utils.data import DataLoader
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # ==========================================
 # 1. SETUP HARDWARE (RTX 4050 GPU / CUDA)
@@ -24,8 +27,8 @@ DEVICE = setup_device()
 # ==========================================
 # 2. HYPERPARAMETERS (EXACT TABLE 3 SETTINGS)
 # ==========================================
-TRAIN_DIR = "4_balanced_data/train"
-MODEL_SAVE_DIR = "model"
+TRAIN_DIR = str(PROJECT_ROOT / "4_balanced_data" / "train")
+MODEL_SAVE_DIR = str(PROJECT_ROOT / "model")
 MODEL_SAVE_PATH = os.path.join(MODEL_SAVE_DIR, "resnet50_best.pth")
 
 INPUT_SIZE = (224, 224)       # 224x224 RGB

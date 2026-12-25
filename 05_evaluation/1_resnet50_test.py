@@ -13,15 +13,16 @@ import matplotlib.pyplot as plt
 # 1. HARDWARE SETUP
 # ==========================================
 DEVICE = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # ==========================================
 # 2. CONFIGURATION & PATHS
 # ==========================================
-MODEL_PATH = "model/resnet50_best.pth"
-CLASS_NAMES_FILE = "model/class_names.txt"
-BASE_TEST_DIR = "2_normalized_data"
+MODEL_PATH = str(PROJECT_ROOT / "model" / "resnet50_best.pth")
+CLASS_NAMES_FILE = str(PROJECT_ROOT / "model" / "class_names.txt")
+BASE_TEST_DIR = str(PROJECT_ROOT / "2_normalized_data")
 TEST_FOLDERS = ["test", "test1"]  # Evaluates both folders sequentially
-OUTPUT_BASE_DIR = "test_results"
+OUTPUT_BASE_DIR = str(PROJECT_ROOT / "results" / "resnet50")
 BATCH_SIZE = 16                  # Exact batch size from paper Table 3
 INPUT_SIZE = (224, 224)
 

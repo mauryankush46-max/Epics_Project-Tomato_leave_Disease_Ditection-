@@ -14,18 +14,17 @@ import matplotlib.pyplot as plt
 # 1. HARDWARE SETUP
 # ==========================================
 DEVICE = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # ==========================================
-# 2. DEDICATED SEPARATE PATHS (SWIN-T)
+# 2. DEDICATED SEPARATE PATHS (80% MODEL)
 # ==========================================
-MODEL_PATH = "model/swin_t_best.pth"
-CLASS_NAMES_FILE = "model/swin_t_class_names.txt"
+MODEL_PATH = str(PROJECT_ROOT / "model" / "convnext_small_80pct_best.pth")
+CLASS_NAMES_FILE = str(PROJECT_ROOT / "model" / "convnext_small_80pct_class_names.txt")
 
-BASE_TEST_DIR = "2_normalized_data"
+BASE_TEST_DIR = str(PROJECT_ROOT / "2_normalized_data")
 TEST_FOLDERS = ["test", "test1"]             # Evaluates both folders sequentially
-
-# Dedicated separate directory for Swin-T results:
-OUTPUT_BASE_DIR = "swin_t_test_results"
+OUTPUT_BASE_DIR = str(PROJECT_ROOT / "results" / "convnext_small_80pct")
 
 BATCH_SIZE = 16
 INPUT_SIZE = (224, 224)
@@ -48,7 +47,7 @@ class StrictImageDataset(Dataset):
         if not self.root_dir.exists():
             raise FileNotFoundError(f"Folder not found: {self.root_dir}")
 
-        # Anchor to trained_classes to preserve exact logit order
+        # CRITICAL FIX: Retain EXACT trained class order
         self.classes = []
         for cls_name in trained_classes:
             folder = self.root_dir / cls_name
@@ -78,30 +77,28 @@ class StrictImageDataset(Dataset):
 
 
 # ==========================================
-# 4. SWIN-T MODEL LOADER & DYNAMIC SLICING
+# 4. MODEL LOADER & DYNAMIC SLICING
 # ==========================================
-def build_custom_swin_t(num_classes=9):
-    """Reconstructs the Swin-T architecture with custom head."""
-    model = models.swin_t(weights=None)
-    in_features = model.head.in_features
-    model.head = nn.Sequential(
+def build_custom_convnext_small(num_classes=9):
+    model = models.convnext_small(weights=None)
+    in_features = model.classifier[2].in_features
+    model.classifier[2] = nn.Sequential(
         nn.Dropout(p=0.3),
         nn.Linear(in_features, num_classes)
     )
     return model
 
 
-def load_trained_swin_t(model_path, class_names_file):
-    """Loads weights and class names for Swin-T."""
+def load_trained_convnext_80pct(model_path, class_names_file):
     if not os.path.exists(model_path):
-        raise FileNotFoundError(f"Swin-T checkpoint not found at '{model_path}'! Please ensure training has saved at least one epoch.")
+        raise FileNotFoundError(f"Model checkpoint not found at '{model_path}'!")
     if not os.path.exists(class_names_file):
         raise FileNotFoundError(f"Class names file '{class_names_file}' not found!")
 
     with open(class_names_file, "r") as f:
         trained_classes = [line.strip() for line in f if line.strip()]
 
-    model = build_custom_swin_t(num_classes=len(trained_classes))
+    model = build_custom_convnext_small(num_classes=len(trained_classes))
     checkpoint = torch.load(model_path, map_location=DEVICE)
 
     if isinstance(checkpoint, dict) and "model_state_dict" in checkpoint:
@@ -114,9 +111,9 @@ def load_trained_swin_t(model_path, class_names_file):
     return model, trained_classes
 
 
-def slice_swin_t_for_test_classes(full_model, trained_classes, test_classes):
+def slice_convnext_for_test_classes(full_model, trained_classes, test_classes):
     """
-    Slices the Swin-T head to match only active test classes (e.g. 7 classes in test1).
+    Slices the output layer to match only active test classes (e.g. 7 classes in test1).
     """
     active_indices = [trained_classes.index(c) for c in test_classes if c in trained_classes]
 
@@ -128,13 +125,7 @@ def slice_swin_t_for_test_classes(full_model, trained_classes, test_classes):
     print(f"[*] Slicing output layer: {len(test_classes)} active classes (Excluded: {absent_classes})")
 
     sliced_model = copy.deepcopy(full_model)
-
-    # Locate linear layer in Swin-T head (Sequential(Dropout, Linear))
-    if isinstance(sliced_model.head, nn.Sequential):
-        orig_linear = sliced_model.head[1]
-    else:
-        orig_linear = sliced_model.head
-
+    orig_linear = sliced_model.classifier[2][1]
     in_features = orig_linear.in_features
     new_linear = nn.Linear(in_features, len(active_indices), bias=(orig_linear.bias is not None))
 
@@ -143,11 +134,7 @@ def slice_swin_t_for_test_classes(full_model, trained_classes, test_classes):
         if orig_linear.bias is not None:
             new_linear.bias.copy_(orig_linear.bias[active_indices])
 
-    if isinstance(sliced_model.head, nn.Sequential):
-        sliced_model.head[1] = new_linear
-    else:
-        sliced_model.head = new_linear
-
+    sliced_model.classifier[2][1] = new_linear
     sliced_model.to(DEVICE)
     sliced_model.eval()
     return sliced_model
@@ -226,7 +213,7 @@ def save_evaluation_plots(metrics, y_true, y_pred, confidences, class_names, out
     ax.set_yticklabels(class_names, fontsize=9)
     ax.set_xlabel("Predicted Class", fontsize=11, fontweight="bold", labelpad=10)
     ax.set_ylabel("True Class", fontsize=11, fontweight="bold")
-    ax.set_title("Swin-T Confusion Matrix (Raw Counts)", fontsize=13, fontweight="bold", pad=20)
+    ax.set_title("ConvNeXt (80% Layers) Confusion Matrix (Raw)", fontsize=13, fontweight="bold", pad=20)
 
     thresh = cm.max() / 2.0 if cm.max() > 0 else 1
     for i in range(num_classes):
@@ -248,7 +235,7 @@ def save_evaluation_plots(metrics, y_true, y_pred, confidences, class_names, out
     ax.set_yticklabels(class_names, fontsize=9)
     ax.set_xlabel("Predicted Class", fontsize=11, fontweight="bold", labelpad=10)
     ax.set_ylabel("True Class", fontsize=11, fontweight="bold")
-    ax.set_title("Swin-T Normalized Confusion Matrix (%)", fontsize=13, fontweight="bold", pad=20)
+    ax.set_title("ConvNeXt (80% Layers) Normalized Confusion Matrix (%)", fontsize=13, fontweight="bold", pad=20)
 
     for i in range(num_classes):
         for j in range(num_classes):
@@ -270,7 +257,7 @@ def save_evaluation_plots(metrics, y_true, y_pred, confidences, class_names, out
     ax.bar(x, recs, width, label="Recall", color="#27ae60")
     ax.bar(x + width, f1s, width, label="F1-Score", color="#c0392b")
     ax.set_ylabel("Score (%)", fontsize=11, fontweight="bold")
-    ax.set_title("Swin-T Per-Class Precision, Recall, and F1-Score", fontsize=13, fontweight="bold")
+    ax.set_title("ConvNeXt (80% Layers) Per-Class Precision, Recall, F1", fontsize=13, fontweight="bold")
     ax.set_xticks(x)
     ax.set_xticklabels(class_names, rotation=35, ha="right", fontsize=9)
     ax.set_ylim([0, 115])
@@ -291,7 +278,7 @@ def save_evaluation_plots(metrics, y_true, y_pred, confidences, class_names, out
     ax.invert_yaxis()
     ax.set_xlabel("Accuracy (%)", fontsize=11, fontweight="bold")
     ax.set_xlim([0, 120])
-    ax.set_title("Swin-T Per-Class Accuracy & Sample Count (Support)", fontsize=13, fontweight="bold")
+    ax.set_title("ConvNeXt (80% Layers) Per-Class Accuracy & Sample Count", fontsize=13, fontweight="bold")
 
     for i, bar in enumerate(bars):
         ax.text(accs[i] + 1.5, bar.get_y() + bar.get_height() / 2,
@@ -310,7 +297,7 @@ def save_evaluation_plots(metrics, y_true, y_pred, confidences, class_names, out
     ax.hist(correct_confs, bins=25, alpha=0.7, label=f"Correct (n={len(correct_confs)})", color="#27ae60", edgecolor="black")
     if len(incorrect_confs) > 0:
         ax.hist(incorrect_confs, bins=25, alpha=0.7, label=f"Incorrect (n={len(incorrect_confs)})", color="#c0392b", edgecolor="black")
-    ax.set_title("Swin-T Prediction Confidence Distribution", fontsize=13, fontweight="bold")
+    ax.set_title("ConvNeXt (80% Layers) Prediction Confidence Distribution", fontsize=13, fontweight="bold")
     ax.set_xlabel("Confidence Score (Softmax Probability)", fontsize=11, fontweight="bold")
     ax.set_ylabel("Number of Test Images", fontsize=11, fontweight="bold")
     ax.legend()
@@ -342,7 +329,7 @@ def save_evaluation_plots(metrics, y_true, y_pred, confidences, class_names, out
     # 7. Plain-Text Report
     with open(os.path.join(out_dir, "classification_report.txt"), "w") as f:
         f.write("=" * 65 + "\n")
-        f.write("         SWIN TRANSFORMER (SWIN-T) EVALUATION REPORT\n")
+        f.write("   CONVNEXT-SMALL (80% LAYERS) EVALUATION REPORT\n")
         f.write("=" * 65 + "\n")
         f.write(f"{'Class Name':<32} {'Precision':<10} {'Recall':<10} {'F1-Score':<10} {'Support':<8}\n")
         f.write("-" * 65 + "\n")
@@ -367,7 +354,7 @@ def evaluate_folder(folder_name, full_model, trained_classes):
         return
 
     print("\n" + "=" * 65)
-    print(f"      TESTING SWIN-T ON: '{test_dir}'")
+    print(f"   TESTING 80%-LAYER CONVNEXT ON: '{test_dir}'")
     print("=" * 65)
 
     data_transform = transforms.Compose([
@@ -382,7 +369,7 @@ def evaluate_folder(folder_name, full_model, trained_classes):
     print(f"[*] Classes detected  : {len(test_classes)} {test_classes}")
 
     # Slice output layer dynamically if classes are missing (e.g. test1)
-    model = slice_swin_t_for_test_classes(full_model, trained_classes, test_classes)
+    model = slice_convnext_for_test_classes(full_model, trained_classes, test_classes)
 
     test_loader = DataLoader(
         test_dataset,
@@ -434,7 +421,7 @@ def evaluate_folder(folder_name, full_model, trained_classes):
         writer.writeheader()
         writer.writerows(file_records)
 
-    print(f"\n[+] RESULTS FOR SWIN-T ON '{folder_name}':")
+    print(f"\n[+] RESULTS FOR 80% CONVNEXT ON '{folder_name}':")
     print(f"    - Overall Accuracy  : {metrics['accuracy']:.2f}%")
     print(f"    - Macro F1-Score    : {metrics['macro_f1']:.2f}%")
     print(f"    - Weighted F1-Score : {metrics['weighted_f1']:.2f}%")
@@ -444,22 +431,22 @@ def evaluate_folder(folder_name, full_model, trained_classes):
 
 def main():
     print("\n" + "=" * 65)
-    print("      SWIN-TRANSFORMER (SWIN-T) COMPREHENSIVE EVALUATION")
+    print("   CONVNEXT-SMALL (80% LAYERS) COMPREHENSIVE EVALUATION")
     print("=" * 65)
     print(f"Model checkpoint : {MODEL_PATH}")
     print(f"Class names file : {CLASS_NAMES_FILE}")
     print(f"Output directory : {OUTPUT_BASE_DIR}")
     print(f"Device           : {DEVICE}")
 
-    full_model, trained_classes = load_trained_swin_t(MODEL_PATH, CLASS_NAMES_FILE)
+    full_model, trained_classes = load_trained_convnext_80pct(MODEL_PATH, CLASS_NAMES_FILE)
     print(f"[*] Model trained on {len(trained_classes)} classes: {trained_classes}")
 
     for folder in TEST_FOLDERS:
         evaluate_folder(folder, full_model, trained_classes)
 
     print("\n" + "=" * 65)
-    print("[+] ALL SWIN-T EVALUATIONS COMPLETE!")
-    print(f"[+] Results saved in:\n    - {OUTPUT_BASE_DIR}/test/\n    - {OUTPUT_BASE_DIR}/test1/")
+    print("[+] ALL EVALUATIONS COMPLETE!")
+    print(f"[+] Separate 80% results saved in:\n    - {OUTPUT_BASE_DIR}/test/\n    - {OUTPUT_BASE_DIR}/test1/")
     print("=" * 65 + "\n")
 
 

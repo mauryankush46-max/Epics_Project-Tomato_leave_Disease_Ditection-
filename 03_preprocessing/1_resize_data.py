@@ -2,9 +2,12 @@ import os
 import cv2
 from pathlib import Path
 
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
 # Base input folder (checks 'sam2_segmented_data' first, falls back to 'data')
-BASE_INPUT_DIR = "sam2_segmented_data" if Path("sam2_segmented_data").exists() else "data"
-BASE_OUTPUT_DIR = "1_resized_data"
+_SAM2_DIR = PROJECT_ROOT / "sam2_segmented_data"
+BASE_INPUT_DIR = str(_SAM2_DIR if _SAM2_DIR.exists() else PROJECT_ROOT / "data")
+BASE_OUTPUT_DIR = str(PROJECT_ROOT / "1_resized_data")
 SPLITS = ["train", "test", "test1"]
 TARGET_SIZE = (224, 224)
 

@@ -14,18 +14,19 @@ import matplotlib.pyplot as plt
 # 1. HARDWARE SETUP
 # ==========================================
 DEVICE = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # ==========================================
 # 2. DEDICATED SEPARATE PATHS (CONTROLLED ENV)
 # ==========================================
-MODEL_PATH = "model/swin_t_best.pth"
-CLASS_NAMES_FILE = "model/swin_t_class_names.txt"
+MODEL_PATH = str(PROJECT_ROOT / "model" / "swin_t_best.pth")
+CLASS_NAMES_FILE = str(PROJECT_ROOT / "model" / "swin_t_class_names.txt")
 
-BASE_TEST_DIR = "."
+BASE_TEST_DIR = str(PROJECT_ROOT)
 TEST_FOLDERS = ["test1_controlled_env"]     # Evaluates the controlled-env test1 folder
 
-# Dedicated separate directory — keeps swin_t_test_results/ and all other results safe:
-OUTPUT_BASE_DIR = "swin_t_controlled_env_results"
+# Dedicated separate directory — keeps results/swin_t/ and all other results safe:
+OUTPUT_BASE_DIR = str(PROJECT_ROOT / "results" / "swin_t_controlled_env")
 
 BATCH_SIZE = 16
 INPUT_SIZE = (224, 224)

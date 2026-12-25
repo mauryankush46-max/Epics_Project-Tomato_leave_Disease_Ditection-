@@ -1,14 +1,23 @@
 import os
+from pathlib import Path
 import cv2
 import numpy as np
 from ultralytics import SAM
 from tqdm import tqdm
 
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
 def segment_leaves_with_sam2(
-    input_folder="data_cropped", 
-    output_folder="sam2_segmented_data", 
-    model_name="sam2_b.pt"
+    input_folder=None, 
+    output_folder=None, 
+    model_name=None
 ):
+    if input_folder is None:
+        input_folder = str(PROJECT_ROOT / "data_cropped")
+    if output_folder is None:
+        output_folder = str(PROJECT_ROOT / "sam2_segmented_data")
+    if model_name is None:
+        model_name = str(PROJECT_ROOT / "sam2_b.pt")
     print(f"Loading SAM 2 ({model_name}) on GPU...\n")
     model = SAM(model_name)
 
@@ -86,7 +95,7 @@ def segment_leaves_with_sam2(
 
 if __name__ == "__main__":
     segment_leaves_with_sam2(
-        input_folder="data_cropped",
-        output_folder="sam2_segmented_data",
-        model_name="sam2_b.pt"
+        input_folder=str(PROJECT_ROOT / "data_cropped"),
+        output_folder=str(PROJECT_ROOT / "sam2_segmented_data"),
+        model_name=str(PROJECT_ROOT / "sam2_b.pt")
     )

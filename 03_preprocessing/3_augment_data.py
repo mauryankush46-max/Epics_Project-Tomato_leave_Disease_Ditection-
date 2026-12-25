@@ -4,8 +4,10 @@ import random
 import numpy as np
 from pathlib import Path
 
-INPUT_FOLDER = "2_normalized_data/train"
-OUTPUT_FOLDER = "3_augmented_data/train"
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+INPUT_FOLDER = str(PROJECT_ROOT / "2_normalized_data" / "train")
+OUTPUT_FOLDER = str(PROJECT_ROOT / "3_augmented_data" / "train")
 
 def apply_flipping(img):
     # 0 = vertical, 1 = horizontal, -1 = both

@@ -3,8 +3,10 @@ import cv2
 import numpy as np
 from pathlib import Path
 
-BASE_INPUT_DIR = "1_resized_data"
-BASE_OUTPUT_DIR = "2_normalized_data"
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+BASE_INPUT_DIR = str(PROJECT_ROOT / "1_resized_data")
+BASE_OUTPUT_DIR = str(PROJECT_ROOT / "2_normalized_data")
 SPLITS = ["train", "test", "test1"]
 
 def normalize_leaf_pixels(img):

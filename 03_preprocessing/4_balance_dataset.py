@@ -4,8 +4,10 @@ import random
 from pathlib import Path
 from collections import Counter
 
-INPUT_FOLDER = "3_augmented_data/train"
-OUTPUT_FOLDER = "4_balanced_data/train"
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+INPUT_FOLDER = str(PROJECT_ROOT / "3_augmented_data" / "train")
+OUTPUT_FOLDER = str(PROJECT_ROOT / "4_balanced_data" / "train")
 
 def augment_one(img):
     """Generates a random geometric variation for balancing underrepresented classes."""

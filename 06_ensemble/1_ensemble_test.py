@@ -13,10 +13,11 @@ from torch.utils.data import DataLoader, Dataset
 # 1. HARDWARE & CONFIGURATION
 # ==========================================
 DEVICE = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
-BASE_TEST_DIR = "2_normalized_data"
+BASE_TEST_DIR = str(PROJECT_ROOT / "2_normalized_data")
 TEST_FOLDERS = ["test1"]                 # Change to ["test", "test1"] to test both
-OUTPUT_BASE_DIR = "ensemble_test_results"
+OUTPUT_BASE_DIR = str(PROJECT_ROOT / "results" / "ensemble")
 
 BATCH_SIZE = 16
 INPUT_SIZE = (224, 224)
@@ -27,22 +28,22 @@ ENSEMBLE_MODELS = [
     {
         "name": "ResNet-50",
         "arch": "resnet50",
-        "model_path": "model/resnet50_best.pth",
-        "class_file": "model/class_names.txt",
+        "model_path": str(PROJECT_ROOT / "model" / "resnet50_best.pth"),
+        "class_file": str(PROJECT_ROOT / "model" / "class_names.txt"),
         "weight": 0.20,
     },
     {
         "name": "ConvNeXt-Small",
         "arch": "convnext_small",
-        "model_path": "model/convnext_small_224_best.pth",
-        "class_file": "model/convnext_small_class_names.txt",
+        "model_path": str(PROJECT_ROOT / "model" / "convnext_small_224_best.pth"),
+        "class_file": str(PROJECT_ROOT / "model" / "convnext_small_class_names.txt"),
         "weight": 0.40,
     },
     {
         "name": "Swin-T",
         "arch": "swin_t",
-        "model_path": "model/swin_t_best.pth",
-        "class_file": "model/swin_t_class_names.txt",
+        "model_path": str(PROJECT_ROOT / "model" / "swin_t_best.pth"),
+        "class_file": str(PROJECT_ROOT / "model" / "swin_t_class_names.txt"),
         "weight": 0.40,
     },
 ]
@@ -471,7 +472,7 @@ def main():
         if os.path.exists(cfg["model_path"]) and os.path.exists(cfg["class_file"])
     ]
     if not active_configs:
-        raise FileNotFoundError("No valid model checkpoints found in 'model/'!")
+        raise FileNotFoundError(f"No valid model checkpoints found in '{PROJECT_ROOT / 'model'}'!")
 
     print(f"[*] Found {len(active_configs)} trained models for ensemble:")
     for cfg in active_configs:

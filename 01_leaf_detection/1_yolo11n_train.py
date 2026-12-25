@@ -1,7 +1,10 @@
 import os
+from pathlib import Path
 import torch
 import yaml
 from ultralytics import YOLO
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 def setup_gpu():
     """
@@ -19,12 +22,14 @@ def setup_gpu():
         return "cpu"
 
 
-def get_dataset_config(data_folder="yolo11_data"):
+def get_dataset_config(data_folder=None):
     """
     Looks for data.yaml inside yolo11_data.
     If it's already there (e.g., from Roboflow), we use it directly.
     If missing, we create a clean one matching the 80% train / 20% val split.
     """
+    if data_folder is None:
+        data_folder = str(PROJECT_ROOT / "yolo11_data")
     yaml_file = os.path.join(data_folder, "data.yaml")
     
     if os.path.exists(yaml_file):
@@ -64,11 +69,11 @@ def main():
     device = setup_gpu()
     
     # 2. Verify dataset settings
-    data_yaml = get_dataset_config("yolo11_data")
+    data_yaml = get_dataset_config(str(PROJECT_ROOT / "yolo11_data"))
     
     # 3. Load YOLO11 Nano base weights (from the paper)
     print("\n[*] Loading pretrained YOLO11n weights...")
-    model = YOLO("yolo11n.pt")
+    model = YOLO(str(PROJECT_ROOT / "yolo11n.pt"))
     
     # 4. Start training with the paper's exact hyperparameter settings
     print("\n[*] Launching training for 50 epochs...")
@@ -93,7 +98,7 @@ def main():
         cos_lr=True,                # Cosine learning rate decay schedule
         device=device,              # Automatically uses your RTX 4050 GPU
         workers=2,                  # Safe number of background data workers for Windows
-        project="leaf_training_runs",
+        project=str(PROJECT_ROOT / "leaf_training_runs"),
         name="yolo11n_leaf_detector",
         save=True,
         verbose=True
@@ -102,7 +107,7 @@ def main():
     print("\n" + "=" * 60)
     print("[+] Training completed successfully!")
     print("[+] Your best trained model weights are saved at:")
-    print("    leaf_training_runs/yolo11n_leaf_detector/weights/best.pt")
+    print(f"    {PROJECT_ROOT / 'leaf_training_runs' / 'yolo11n_leaf_detector' / 'weights' / 'best.pt'}")
     print("=" * 60 + "\n")
 
 

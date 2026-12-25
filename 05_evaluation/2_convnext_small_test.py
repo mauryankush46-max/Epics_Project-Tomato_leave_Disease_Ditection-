@@ -474,15 +474,16 @@ import matplotlib.pyplot as plt
 # 1. HARDWARE SETUP
 # ==========================================
 DEVICE = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # ==========================================
 # 2. CONFIGURATION & PATHS
 # ==========================================
-MODEL_PATH = "model/convnext_small_224_best.pth"
-CLASS_NAMES_FILE = "model/convnext_small_class_names.txt"
-BASE_TEST_DIR = "2_normalized_data"
+MODEL_PATH = str(PROJECT_ROOT / "model" / "convnext_small_224_best.pth")
+CLASS_NAMES_FILE = str(PROJECT_ROOT / "model" / "convnext_small_class_names.txt")
+BASE_TEST_DIR = str(PROJECT_ROOT / "2_normalized_data")
 TEST_FOLDERS = ["test", "test1"]  # Evaluates both folders
-OUTPUT_BASE_DIR = "convnext_test_results"
+OUTPUT_BASE_DIR = str(PROJECT_ROOT / "results" / "convnext_small")
 BATCH_SIZE = 16                 # Test batch size = 16
 INPUT_SIZE = (224, 224)
 
@@ -510,8 +511,8 @@ def load_trained_convnext(model_path, class_names_file):
     if os.path.exists(class_names_file):
         with open(class_names_file, "r") as f:
             trained_classes = [line.strip() for line in f if line.strip()]
-    elif os.path.exists("model/class_names.txt"):
-        with open("model/class_names.txt", "r") as f:
+    elif os.path.exists(str(PROJECT_ROOT / "model" / "class_names.txt")):
+        with open(str(PROJECT_ROOT / "model" / "class_names.txt"), "r") as f:
             trained_classes = [line.strip() for line in f if line.strip()]
     else:
         raise FileNotFoundError(f"Class names file '{class_names_file}' not found!")

@@ -4,6 +4,8 @@ import torch
 from pathlib import Path
 from ultralytics import YOLO
 
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
 # ==========================================
 # 1. SETUP HARDWARE (RTX 4050 GPU)
 # ==========================================
@@ -31,12 +33,12 @@ def find_yolo11n_weights(specified_path=None):
 
     # Common save locations from training scripts
     candidate_paths = [
-        "leaf_training_runs/yolo11n_leaf_detector/weights/best.pt",
-        "runs/detect/yolo11n_leaf_detector/weights/best.pt",
-        "runs/detect/train/weights/best.pt",
-        "runs_leaf_detect/yolo11n_leaf_detector/weights/best.pt",
-        "weights/best.pt",
-        "best.pt"
+        str(PROJECT_ROOT / "leaf_training_runs" / "yolo11n_leaf_detector" / "weights" / "best.pt"),
+        str(PROJECT_ROOT / "runs" / "detect" / "yolo11n_leaf_detector" / "weights" / "best.pt"),
+        str(PROJECT_ROOT / "runs" / "detect" / "train" / "weights" / "best.pt"),
+        str(PROJECT_ROOT / "runs_leaf_detect" / "yolo11n_leaf_detector" / "weights" / "best.pt"),
+        str(PROJECT_ROOT / "weights" / "best.pt"),
+        str(PROJECT_ROOT / "best.pt")
     ]
 
     for path in candidate_paths:
@@ -46,7 +48,7 @@ def find_yolo11n_weights(specified_path=None):
 
     # If not found in standard paths, search recursively for any best.pt
     print("[*] Searching for 'best.pt' in project folders...")
-    for found in Path(".").rglob("best.pt"):
+    for found in PROJECT_ROOT.rglob("best.pt"):
         print(f"[+] Found weights at: '{found}'")
         return str(found)
 
@@ -100,11 +102,15 @@ def crop_leaf_from_image(image, model, conf_threshold=0.25, padding=5):
 # 4. DATASET PROCESSING CONTROLLER
 # ==========================================
 def process_data_folder(
-    input_folder="data",
-    output_folder="data_cropped",
+    input_folder=None,
+    output_folder=None,
     custom_model_path=None,
     conf_threshold=0.25
 ):
+    if input_folder is None:
+        input_folder = str(PROJECT_ROOT / "data")
+    if output_folder is None:
+        output_folder = str(PROJECT_ROOT / "data_cropped")
     print("\n" + "=" * 65)
     print("      AUTOMATIC LEAF DETECTION & CROPPING (YOLO11n)")
     print("=" * 65)
@@ -168,8 +174,8 @@ def process_data_folder(
 
 if __name__ == "__main__":
     process_data_folder(
-        input_folder="data",
-        output_folder="data_cropped",
+        input_folder=str(PROJECT_ROOT / "data"),
+        output_folder=str(PROJECT_ROOT / "data_cropped"),
         custom_model_path=None,   # Auto-detects your trained weights
         conf_threshold=0.25       # Minimum detection confidence
     )
